@@ -50,9 +50,6 @@ Software Engineering student at **Universitas Pendidikan Indonesia (GPA 3.90/4.0
   <img src="https://skillicons.dev/icons?i=nextjs,react,laravel,tailwind,mysql" alt="Frameworks & Databases" />
   <br /><br />
   <img src="https://skillicons.dev/icons?i=linux,kali,git,github,postman,figma,vscode" alt="Systems, Security & Dev Tools" />
-  <br /><br />
-  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-0f172a?style=for-the-badge&logo=cisco&logoColor=34d399" alt="Cisco Packet Tracer" />
-  <img src="https://img.shields.io/badge/VirtualBox-0f172a?style=for-the-badge&logo=virtualbox&logoColor=34d399" alt="VirtualBox" />
 
 </div>
 
