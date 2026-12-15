@@ -4,7 +4,13 @@
     <img src="./assets/header.svg" width="100%" alt="Dwi Kautsar — Software Engineer, Networking, and Cybersecurity" />
   </a>
 
-  <br /><br />
+  <br />
+
+  <a href="https://web-portofolio-wi-kauts.vercel.app" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=1100&color=34D399&center=true&vCenter=true&width=760&height=34&lines=Building+Resilient+Full-Stack+Web+Systems+(Next.js+%C2%B7+Laravel+%C2%B7+MySQL);Networking+Administration+%26+Web+Security+(OWASP+Top+10+%C2%B7+VAPT+%C2%B7+CTF);Software+Engineering+%40+UPI+(GPA+3.90)%20%C2%B7+Lab+Teaching+Assistant" alt="Animated Role Subtitle" />
+  </a>
+
+  <br />
 
   <a href="https://web-portofolio-wi-kauts.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=34d399" alt="Portfolio" />
@@ -58,10 +64,19 @@ Software Engineering student at **Universitas Pendidikan Indonesia (GPA 3.90/4.0
 
   <br /><br />
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DwiKautsar&background=0d1117&stroke=1e293b&ring=10b981&fire=34d399&currStreakLabel=34d399&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=DwiKautsar&background=0d1117&stroke=1e293b&ring=10b981&fire=34d399&currStreakLabel=34d399&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" alt="GitHub Streak" />
 
   <br /><br />
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DwiKautsar&bg_color=0d1117&color=94a3b8&line=10b981&point=34d399&area=true&area_color=10b981&custom_title=Contribution%20Activity" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DwiKautsar&theme=github_dark" height="185" alt="Profile Details & Activity Summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DwiKautsar&theme=github_dark&utcOffset=7" height="185" alt="Productive Time (WIB / UTC+7)" />
+
+  <br /><br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DwiKautsar/DwiKautsar/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DwiKautsar/DwiKautsar/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/DwiKautsar/DwiKautsar/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 
 </div>

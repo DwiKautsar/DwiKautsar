@@ -7,7 +7,7 @@
     </linearGradient>
 
     <radialGradient id="emeraldGlow" cx="82%" cy="48%" r="48%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.20" />
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
       <stop offset="60%" stop-color="#059669" stop-opacity="0.06" />
       <stop offset="100%" stop-color="#090d10" stop-opacity="0" />
     </radialGradient>
@@ -18,6 +18,12 @@
       <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
     </linearGradient>
 
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0" />
+      <stop offset="50%" stop-color="#a7f3d0" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </linearGradient>
+
     <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.14" />
     </pattern>
@@ -25,36 +31,95 @@
     <clipPath id="cardClip">
       <rect x="1" y="1" width="1198" height="248" rx="16" ry="16" />
     </clipPath>
+
+    <style>
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.85); }
+      }
+      @keyframes ringPulse {
+        0% { opacity: 0.7; transform: scale(1); }
+        100% { opacity: 0; transform: scale(2.4); }
+      }
+      @keyframes waveFlow {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -120; }
+      }
+      @keyframes waveBreathe {
+        0%, 100% { opacity: 0.75; }
+        50% { opacity: 1; }
+      }
+      @keyframes shimmerSlide {
+        0% { transform: translateX(-140px); opacity: 0; }
+        25% { opacity: 1; }
+        75% { opacity: 1; }
+        100% { transform: translateX(360px); opacity: 0; }
+      }
+      @keyframes glowDrift {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+
+      .status-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: dotPulse 2.4s ease-in-out infinite;
+      }
+      .status-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: ringPulse 2.4s ease-out infinite;
+      }
+      .wave-group {
+        animation: waveBreathe 6s ease-in-out infinite;
+      }
+      .wave-line-a {
+        stroke-dasharray: 28 12;
+        animation: waveFlow 7s linear infinite;
+      }
+      .wave-line-b {
+        stroke-dasharray: 42 18;
+        animation: waveFlow 10s linear infinite reverse;
+      }
+      .shimmer-bar {
+        animation: shimmerSlide 4.5s ease-in-out infinite;
+      }
+      .ambient-glow {
+        animation: glowDrift 5s ease-in-out infinite;
+      }
+    </style>
   </defs>
 
   <g clip-path="url(#cardClip)">
     <!-- Canvas Background -->
     <rect width="1200" height="250" fill="url(#bgGrad)" />
     <rect width="1200" height="250" fill="url(#dotGrid)" />
-    <rect width="1200" height="250" fill="url(#emeraldGlow)" />
+    <rect class="ambient-glow" width="1200" height="250" fill="url(#emeraldGlow)" />
 
-    <!-- Subtle Contour Wave Lines on Right (matching portfolio aesthetic) -->
-    <g fill="none" stroke="#10b981" stroke-width="1.2">
-      <path d="M 620 220 C 740 165, 830 95, 960 115 C 1070 132, 1130 68, 1220 45" stroke-opacity="0.28" />
-      <path d="M 640 232 C 760 175, 845 108, 975 126 C 1085 142, 1140 82, 1220 62" stroke-opacity="0.23" />
-      <path d="M 660 244 C 780 185, 860 121, 990 137 C 1100 152, 1150 96, 1220 79" stroke-opacity="0.18" />
-      <path d="M 680 256 C 800 195, 875 134, 1005 148 C 1115 162, 1160 110, 1220 96" stroke-opacity="0.14" />
-      <path d="M 700 268 C 820 205, 890 147, 1020 159 C 1130 172, 1170 124, 1220 113" stroke-opacity="0.10" />
+    <!-- Animated Contour Wave Lines on Right -->
+    <g class="wave-group" fill="none" stroke="#10b981" stroke-width="1.25">
+      <path class="wave-line-a" d="M 620 220 C 740 165, 830 95, 960 115 C 1070 132, 1130 68, 1220 45" stroke-opacity="0.32" />
+      <path d="M 640 232 C 760 175, 845 108, 975 126 C 1085 142, 1140 82, 1220 62" stroke-opacity="0.24" />
+      <path class="wave-line-b" d="M 660 244 C 780 185, 860 121, 990 137 C 1100 152, 1150 96, 1220 79" stroke-opacity="0.22" />
+      <path d="M 680 256 C 800 195, 875 134, 1005 148 C 1115 162, 1160 110, 1220 96" stroke-opacity="0.15" />
+      <path class="wave-line-a" d="M 700 268 C 820 205, 890 147, 1020 159 C 1130 172, 1170 124, 1220 113" stroke-opacity="0.12" />
     </g>
 
     <!-- Monogram DK Watermark on Right -->
-    <text x="1136" y="168" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="126" font-weight="800" letter-spacing="-6" fill="none" stroke="#34d399" stroke-opacity="0.16" stroke-width="1.5">DK</text>
+    <text x="1136" y="168" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="126" font-weight="800" letter-spacing="-6" fill="none" stroke="#34d399" stroke-opacity="0.17" stroke-width="1.5">DK</text>
 
-    <!-- Top-left Status Pill -->
+    <!-- Top-left Live Status Pill -->
     <rect x="48" y="34" width="276" height="28" rx="14" fill="#10b981" fill-opacity="0.10" stroke="#10b981" stroke-opacity="0.35" stroke-width="1" />
-    <circle cx="66" cy="48" r="4" fill="#34d399" />
+    <circle class="status-ring" cx="66" cy="48" r="4" fill="none" stroke="#34d399" stroke-width="1.4" />
+    <circle class="status-dot" cx="66" cy="48" r="4" fill="#34d399" />
     <text x="79" y="52" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#a7f3d0">SOFTWARE ENGINEER · INDONESIA</text>
 
     <!-- Main Editorial Heading -->
     <text x="48" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.5" fill="#f8fafc">DWI KAUTSAR</text>
 
-    <!-- Emerald Divider Line -->
+    <!-- Emerald Divider Line + Animated Shimmer -->
     <rect x="48" y="135" width="380" height="2" rx="1" fill="url(#accentLine)" />
+    <rect class="shimmer-bar" x="48" y="134.5" width="90" height="3" rx="1.5" fill="url(#shimmerGrad)" />
 
     <!-- Role Line -->
     <text x="48" y="170" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#e2e8f0">
